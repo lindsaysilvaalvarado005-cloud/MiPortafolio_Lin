@@ -1,0 +1,34 @@
+.principal {
+  /* border: 1px solid blue; */
+  width: 80%; /* Ocupa el 80% del ancho de su contenedor padre */
+  margin: 0 auto; /* Centra la caja horizontalmente y deja en 0 los márgenes superior e inferior */
+  text-align: center; /* Centra el texto y los elementos en línea (no bloques internos) */
+  
+  /* Nota: Las siguientes dos líneas solo centran verticalmente si el padre tiene display: flex o grid */
+  margin-top: auto; 
+  margin-bottom: auto;
+}
+
+.principal__title {
+    font-size: 2rem;      /* Establece el tamaño de la fuente */
+    font-weight: 600;     /* Aplica un grosor de letra seminegrita (semi-bold) */
+    margin-bottom: 0;     /* Elimina el espacio exterior inferior por defecto que suelen traer los títulos */
+}
+
+.principal__description{
+    font-size: 1.1rem; /* Establece el tamaño de la fuente */
+}
+
+@media(width>=768px){
+    .principal__description{
+        font-size: 1.3rem; /* Aumenta el tamaño de la fuente */
+    }
+
+    .principal__title {
+    font-size: 3rem;            /* Controla el tamaño del texto  */
+    font-weight: 900;           /* Define el grosor o peso visual de la tipografía  */
+    text-transform: uppercase;  /* Altera visualmente las mayúsculas/minúsculas del texto sin modificar el HTML original */
+    padding: 1rem 0;            /* Genera espacio interior (relleno) entre el contenido del elemento y su borde */
+}
+
+}

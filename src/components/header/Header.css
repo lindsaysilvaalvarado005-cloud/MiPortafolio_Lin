@@ -1,0 +1,58 @@
+header{ /*cuando la etiqueta es directa no es necesario el punto,pero si la caja tiene una clase se coloca el punto*/
+    width: 100%;
+    height: 100vh;/*el ancho se adapta dependiendo del ancho de la pantalla*/
+    background-image: linear-gradient(-20deg, #243b37f5 20%, #523c10c0 100%), url('/src/assets/showcase.jpg');/*fondo con imagen*/
+    background-repeat: no-repeat;/*para que la imagen no se repita*/
+    background-size: cover;/*cubrir todo el ancho de la caja*/
+    background-position: 15% 0%;/*que la imagen le digo como posicionar*/
+    color: var(--primary);/*esta en las variables globales*/
+    display: flex;/*automaticamente todos los elementos hijos se ubican uno a lado de otro*/
+    flex-direction: column;/*todas las cajas van a estar una debajo de otra,apiladas como columnas*/
+}
+
+.navbar__container{
+    /* border: 1px solid red; */
+    width: 90%; /* ancho del 90% */
+    margin: 0 auto;/* elimina el margen superior e inferior y centra el bloque horizontalmente dentro de su contenedor. */
+    text-align: center;/* los textos quedaran centrados */
+}
+
+.navbar__logo{
+    margin: 0;/* centrar quitar margenes de arriba e izquierda y derecha abajo */
+    font-size: 1.8rem;/* tamaño del texto */
+    text-transform: uppercase;/* poner todo en mayusculas */
+    font-weight: 900;/* aplicar negrita */
+}
+
+.navbar__menu{
+    padding: 0;/* quitar el relleno interior */
+    margin: 0;/* quiero quitar los margenes de la caja*/
+    /* espaciado externo e interno */
+}
+
+.navbar__menu a {/* enlaces son elementos en linea,se posicionan uno a lado de otro */
+    color: var(--primary);
+    font-size: 1.2rem;
+    font-weight: 600;
+    display: block;/* hace que automaticamente los elementos se conviertan en bloque y ocupen todo el ancho de la pantalla */
+    text-align: left;/* el texto dentro de las cajas se alinean a la izquierda */
+}
+
+.navbar__menu a:hover{/* pseudoclase hover *//* cada vez que se pase el mouse cambia el color secundario */
+    color: var(--secondary);
+    text-decoration: underline;/* se provoca un subrayado */
+}
+
+
+@media(width>=768px){
+    .navbar__container {
+        display: flex;/* los hijos se posicionan uno a lado de otro,la orden la da la clase padre*/
+        justify-content: space-between;/* sirve para distribuir las cajas y se separen en los extremos*//* Permite centrar los elementos en el eje de las x*/
+        align-items: center;/* el nombre esta centrado verticalmente*//*Permite centrar los elementos en el eje de las y */
+        padding: 2rem .5rem;
+    }
+    .navbar__menu{
+        display: flex;/*hace que los enlaces esten uno a lado de otro */
+        gap: 1rem;/*Espacio entre enlaces */
+    }
+}

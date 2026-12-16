@@ -1,19 +1,22 @@
-import Header from "./components/header/Header"
-import About from "./components/about/About2"
-import Proyects from "./components/proyects/Proyects"
-import Footer from "./components/footer/Footer"
-
-
+import { BrowserRouter, Routes, Route } from "react-router";
+import Landing from "./pages/Landing";
+import Login from "./pages/Login";
+import Register from "./pages/Register";
+import Dashboard from "./pages/dashboard";
+import NotFound from "./pages/NotFound";
 
 const App = () => {
   return (
-    <>
-     <Header/>
-     <About/>
-     <Proyects/>
-     <Footer/>
-    </>
-    
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Landing />} />
+        <Route path="login" element={<Login/>} />
+        <Route path="register" element={<Register />} />
+        <Route path="dashboard" element={<Dashboard/>} />
+        <Route path="*" element={<NotFound/>} />
+      </Routes>
+    </BrowserRouter>
+  
   )
 }
 

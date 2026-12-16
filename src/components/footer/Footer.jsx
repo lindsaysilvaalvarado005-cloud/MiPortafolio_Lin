@@ -1,20 +1,29 @@
-import './Footer.css';
+import mail from '../../assets/mail.svg';
+import "./Footer.css";/* se crea una variable mail que toma de la carpeta assets y se coloca en img {} */
+/*https://fontawesome.com/*/
 
-export default function Footer() {
-  return (
-    <footer className="footer-section">
-      <div className="footer-container">
-        <h2 className="footer-heading"></h2>
+const Footer = () => {
+    return (
 
-        <div className="social-icons">
-          <a href="#" className="Inicio">Inicio</a>
-          <a href="#" className="Sobre mi">Sobre mi</a>
-          <a href="#" className="GitHub">GitHub</a>
-          <a href="#" className="Linkedin">Linkedin</a>
-        </div>
+        <footer className="container" id="contact"> {/* del header de menu de navegacion se coloca el identificador,en este caso contact,buscar en HEADER.jsx */}
 
-        <p className="footer-copyright"></p>
-      </div>
-    </footer>
-  );
+            <div className="footer">  {/* 1caja */}
+                <h2 className="footer__title">Contáctame</h2>
+                <div className="footer__icons">
+                    <a href="#" className="fa-brands fa-facebook"></a>
+                    <a href="#" className="fa-brands fa-x-twitter"></a>
+                    <a href="#" className="fa-brands fa-github"></a>
+                    <a href="#" className="fa-brands fa-whatsapp"></a>
+                </div>
+                <p className="footer__copy">Derechos reservados &copy; Lindsay Silva</p>
+            </div>
+
+            <figure className="footer__img"> {/* 2caja */}
+                <img src={mail} className="footer__picture" alt="contactme" />
+            </figure>
+        </footer>
+
+    )
 }
+
+export default Footer
